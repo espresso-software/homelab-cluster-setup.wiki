@@ -14,5 +14,7 @@
 | Calico VXLAN | 4789 | UDP | Nodes | Nodes |
 | Calico Wireguard | 51820, 51821 | UDP | Nodes | Nodes |
 | MetalLB | 7946 | TCP/UDP | Nodes | Nodes |
+| Traefik | 80, 443 | TCP | *Internal* | Traefik IP |
+
 
   
