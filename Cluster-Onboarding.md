@@ -3,6 +3,7 @@
 # Firewall Rules
 | Usage | Ports | Protocol | Source | Destination |
 |-------|-------|----------|--------|-------------|
+| Bastion SSH | 22 | TCP | Bastions | Nodes |
 | Proxy (HTTP) | 80 | TCP | *Any* | Proxy VIP |
 | Proxy (HTTPS) | 443 | TCP | *Any* | Proxy VIP |
 | Pods | *Any* | *Any* | Pod CIDR | Nodes |
