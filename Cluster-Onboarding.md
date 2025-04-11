@@ -4,9 +4,9 @@
 | Usage | Ports | Protocol | Source | Destination |
 |-------|-------|----------|--------|-------------|
 | Bastion SSH | 22 | TCP | Bastions | Nodes |
-| Proxy | 80, 443 | TCP | *Any* | Proxy VIP |
-| Pods | *Any* | *Any* | Pod CIDR | Nodes |
-| Services | *Any* | *Any* | Service CIDR | Nodes |
+| Proxy | 80, 443 | TCP | Pods, Nodes | Proxy VIP |
+| Pods | *Any* | *Any* | Pods| Nodes |
+| Services | *Any* | *Any* | Services | Nodes |
 | Kubernetes API | 6443, 16443 | TCP | Workers | Managers |
 | Kubelet | 10250 | TCP | Nodes | Nodes |
 | Calico BGP | 179 | TCP | Nodes | Nodes |
