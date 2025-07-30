@@ -5,8 +5,27 @@
 3. Using the menu, select "Create PV/PVC"
 
 # Drive Mounting
-1. `fdisk -l` to determine the partition
-2. `mkfs -t ext4 /dev/nvme0np1` (or other device) to format the drive
-3. `/dev/nvme0n1p1 /var/lib/longhorn ext4 defaults 0 1` in `/etc/fstab`
-4. `mount -a`
-5. Verify with `df -h`
+1. Determine the partition
+```bash
+fdisk -l
+```
+2. Format the drive
+```bash
+mkfs -t ext4 /dev/nvme0n1p1
+```
+3. Update `/etc/fstab`
+```bash
+/dev/nvme0n1p1 /var/lib/longhorn ext4 defaults 0 1
+``` 
+4. 
+```bash
+systemctl daemon-reload
+```
+5. 
+```bash
+mount -a
+```
+6. Verify with 
+```bash
+df -h
+```
