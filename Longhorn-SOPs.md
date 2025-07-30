@@ -15,7 +15,7 @@ mkfs -t ext4 /dev/nvme0n1p1
 ```
 3. Update `/etc/fstab`
 ```bash
-/dev/nvme0n1p1 /var/lib/longhorn ext4 defaults 0 1
+echo "/dev/nvme0n1p1 /var/lib/longhorn ext4 defaults 0 1" >> /etc/fstab
 ``` 
 4. 
 ```bash
