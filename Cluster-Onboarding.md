@@ -7,10 +7,12 @@
 | Services | *Any* | *Any* | Services | Nodes |
 | Kubernetes API | 6443, 16443 | TCP | Workers | Managers |
 | Kubelet | 10250 | TCP | Nodes | Nodes |
-| Calico BGP | 179 | TCP | Nodes | Nodes |
-| Calico Typha | 5473 | TCP | Workers | Managers |
-| Calico VXLAN | 4789 | UDP | Nodes | Nodes |
-| Calico Wireguard | 51820, 51821 | UDP | Nodes | Nodes |
+| Cilium etcd access | 2379, 2380 | TCP | Workers | Managers |
+| Cilium VXLAN | 8472 | UDP | Nodes | Nodes |
+| Cilium healthcheck | 4240 | TCP | Nodes | Nodes |
+| Cilium healthcheck |  | ICMP 0 | Nodes | Nodes |
+| Cilium healthcheck |  | ICMP 8 | Nodes | Nodes |
+| Cilium Wireguard | 51820, 51821 | UDP | Nodes | Nodes |
 | MetalLB | 7946 | TCP/UDP | Nodes | Nodes |
 | Traefik | 80, 443 | TCP | *Internal* | Traefik IP |
 
