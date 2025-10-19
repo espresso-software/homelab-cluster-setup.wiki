@@ -3,8 +3,6 @@
 # Firewall Rules
 | Usage | Ports | Protocol | Source | Destination |
 |-------|-------|----------|--------|-------------|
-| Bastion SSH | 22 | TCP | Bastions | Nodes |
-| Proxy | 80, 443 | TCP | Pods, Nodes | Proxy VIP |
 | Pods | *Any* | *Any* | Pods| Nodes |
 | Services | *Any* | *Any* | Services | Nodes |
 | Kubernetes API | 6443, 16443 | TCP | Workers | Managers |
