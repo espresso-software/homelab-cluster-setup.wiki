@@ -9,6 +9,10 @@
 ```bash
 fdisk -l
 ```
+2. If needed, create a partition
+```bash
+sudo parted -s /dev/nvme0n1 mklabel gpt mkpart primary 0% 100%
+```
 2. Format the drive
 ```bash
 mkfs -t ext4 /dev/nvme0n1p1
