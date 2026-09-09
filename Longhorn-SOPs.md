@@ -13,23 +13,27 @@ fdisk -l
 ```bash
 sudo parted -s /dev/nvme0n1 mklabel gpt mkpart primary 0% 100%
 ```
-2. Format the drive
+3. Format the drive
 ```bash
 mkfs -t ext4 /dev/nvme0n1p1
 ```
-3. Update `/etc/fstab`
+4. Update `/etc/fstab`
 ```bash
 echo "/dev/nvme0n1p1 /var/lib/longhorn ext4 defaults 0 1" >> /etc/fstab
 ``` 
-4. 
+5. Add the mountpoint
+```bash
+mkdir -p /var/lib/longhorn
+```
+6. 
 ```bash
 systemctl daemon-reload
 ```
-5. 
+7. 
 ```bash
 mount -a
 ```
-6. Verify with 
+8. Verify with 
 ```bash
 df -h
 ```
